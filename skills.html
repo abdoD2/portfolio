@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | Abdulrahman Mohammed Nabawy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portofolio.css" />
+</head>
+<body>
+  <canvas id="starsCanvas"></canvas>
+
+  <header class="site-nav">
+    <a href="portofolio.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="34" r="16" stroke="#9aa3b2" stroke-width="4.5"/>
+          <path d="M14 14 H50" stroke="#b0b8c5" stroke-width="4.5" stroke-linecap="square"/>
+          <path d="M32 14 V54" stroke="#9aa3b2" stroke-width="4.5" stroke-linecap="square"/>
+          <path d="M17 21 L47 49" stroke="#cbd5e1" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Abdulrahman Mohammed Nabawy</span>
+    </a>
+    <nav class="nav-links">
+      <a href="about.html">About</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="searchTrigger" class="search-btn" type="button">Search <kbd>Ctrl K</kbd></button>
+      <a href="cv.pdf" download class="cv-nav-btn">CV</a>
+    </div>
+  </header>
+
+  <main class="container skills-page">
+    <section class="skills-hero">
+      <div class="section-label">
+        <span class="num-red">04</span>
+        <span class="label-line"></span>
+        <span>SKILLS_&_TOOLS</span>
+      </div>
+      <h1 class="skills-heading">Technical Skills</h1>
+      <p class="skills-intro">Tools, languages, and environments I use regularly in offensive security labs, networking, software testing, and full-stack development.</p>
+
+      <div class="skill-filters" role="tablist" aria-label="Filter skills">
+        <button class="filter-pill active" data-filter="all" type="button">All</button>
+        <button class="filter-pill" data-filter="security" type="button">Security</button>
+        <button class="filter-pill" data-filter="development" type="button">Development</button>
+        <button class="filter-pill" data-filter="systems" type="button">Systems &amp; QA</button>
+      </div>
+    </section>
+
+    <div class="skills-layout">
+      <!-- Left: Open Categorized Skill Rows -->
+      <div class="skills-groups">
+        <!-- 01 · Offensive Security -->
+        <section class="skill-group" data-category="security">
+          <div class="skill-group-head">
+            <div class="group-title-row">
+              <h2>01 · Offensive Security &amp; Enumeration</h2>
+              <span class="cert-count">6</span>
+            </div>
+            <p class="cert-caption">Reconnaissance, traffic interception, web testing, and lab exploitation.</p>
+          </div>
+          <div class="skill-chip-list">
+            <button class="skill-chip active" data-skill="nmap" type="button">Nmap</button>
+            <button class="skill-chip" data-skill="burp" type="button">Burp Suite</button>
+            <button class="skill-chip" data-skill="ffuf" type="button">ffuf</button>
+            <button class="skill-chip" data-skill="wireshark" type="button">Wireshark</button>
+            <button class="skill-chip" data-skill="netcat" type="button">Netcat</button>
+            <button class="skill-chip" data-skill="htb" type="button">Hack The Box</button>
+          </div>
+        </section>
+
+        <!-- 02 · Systems, Networking & Platforms -->
+        <section class="skill-group" data-category="systems">
+          <div class="skill-group-head">
+            <div class="group-title-row">
+              <h2>02 · Systems, Networking &amp; QA</h2>
+              <span class="cert-count">5</span>
+            </div>
+            <p class="cert-caption">OS environments, network simulation, and software verification.</p>
+          </div>
+          <div class="skill-chip-list">
+            <button class="skill-chip" data-skill="kali" type="button">Kali Linux</button>
+            <button class="skill-chip" data-skill="linux" type="button">Linux (RH104)</button>
+            <button class="skill-chip" data-skill="packet" type="button">Packet Tracer</button>
+            <button class="skill-chip" data-skill="curl" type="button">curl &amp; smbclient</button>
+            <button class="skill-chip" data-skill="istqb" type="button">ISTQB &amp; Selenium</button>
+          </div>
+        </section>
+
+        <!-- 03 · Development & Databases -->
+        <section class="skill-group" data-category="development">
+          <div class="skill-group-head">
+            <div class="group-title-row">
+              <h2>03 · Development &amp; Databases</h2>
+              <span class="cert-count">6</span>
+            </div>
+            <p class="cert-caption">Full-stack web apps, automation scripts, and relational databases.</p>
+          </div>
+          <div class="skill-chip-list">
+            <button class="skill-chip" data-skill="python" type="button">Python</button>
+            <button class="skill-chip" data-skill="js" type="button">JavaScript</button>
+            <button class="skill-chip" data-skill="react" type="button">React &amp; Vite</button>
+            <button class="skill-chip" data-skill="node" type="button">Node.js &amp; Express</button>
+            <button class="skill-chip" data-skill="sql" type="button">SQL / MySQL</button>
+            <button class="skill-chip" data-skill="git" type="button">Git &amp; GitHub</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right: Minimal Inspector Panel -->
+      <aside class="skill-inspector" id="skillInspector">
+        <span class="inspector-cat" id="inspCat">SECURITY</span>
+        <h3 class="inspector-title" id="inspTitle">Nmap</h3>
+        <p class="inspector-desc" id="inspDesc">
+          Network discovery, port scanning, service version detection, and NSE scripting across lab subnets and Hack The Box machines.
+        </p>
+        <div class="inspector-meta">
+          <span class="inspector-label">USED IN</span>
+          <p class="inspector-context" id="inspContext">NTI Penetration Testing (120 hrs) · Hack The Box Labs</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="portofolio.js"></script>
+</body>
+</html>
