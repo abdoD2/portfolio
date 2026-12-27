@@ -207,9 +207,9 @@ if (termInput && termOutput) {
   const commands = {
     help: 'Available: whoami, projects, skills, clear',
     whoami: 'Abdulrahman Mohammed Nabawy — Red Teaming & Aspiring Penetration Tester.',
-    projects: ['• EliteVo Co.', '• Maze Solver', '• CPU Scheduling Simulator', '• Student Management System & EduGuide'].join('\n'),
-    skills: '• Offensive Security : Nmap, Burp Suite, ffuf, httpx, Kali Linux, HTB\n• Scripting & Web  : Python, Bash, Git, HTML/CSS\n→ Visit skills.html to inspect the full interactive arsenal.',
-    contact:'• Email : abdo24681mn@gmail.com\n• WhatsApp : +201060123627\n→ Or visit contact.html to send a message directly.'
+    projects: ['• EliteVo Co.', '• Maze Solver.', '• CPU Scheduling Simulator.', '• Student Management System & EduGuide.'].join('\n'),
+    skills: '• Offensive Security : Burp Suite, Nmap, httpx, Kali Linux, HTB.\n• Scripting & Web  : Python, Bash, Git, HTML/CSS.\n→ Visit Skills Page to inspect the full interactive arsenal.',
+    contact:'• Email : abdo24681mn@gmail.com\n• WhatsApp : +201060123627\n→ Or visit contact page to send a message directly.'
   };
   termInput.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
